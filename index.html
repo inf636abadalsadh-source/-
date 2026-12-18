@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حاسوب  ستور | الصفحة الرئيسية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav">
+      <a class="logo" href="index.html"> حاسوب <b> ستور </b></a>
+      <nav aria-label="القائمة الرئيسية">
+        <ul class="menu">
+          <li><a href="index.html" class="current" aria-current="page">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-body">
+        <div class="hero-text">
+          <h1>اختر حاسبتك<br>بالشركة واللون</h1>
+          <p>حدّد الشركة واللون المفضل، وستظهر لك الحاسبات المتوفرة مع المواصفات والسعر مباشرة.</p>
+        </div>
+        <div class="hero-laptop"><img id="heroLaptop" alt="حاسبة محمولة بلون الاختيار الحالي"></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="filters" aria-label="اختيار الشركة واللون">
+        <div class="group">
+          <h2>الشركة</h2>
+          <div class="brands" id="brandOptions">
+            <button class="brand-btn active" data-brand="all">الكل</button>
+            <button class="brand-btn dell" data-brand="Dell">Dell</button>
+            <button class="brand-btn hp" data-brand="HP">HP</button>
+            <button class="brand-btn lenovo" data-brand="Lenovo">Lenovo</button>
+          </div>
+        </div>
+        <div class="group">
+          <h2>اللون</h2>
+          <div class="swatches" id="colorOptions">
+            <button class="swatch active" data-color="all"><i class="sw all"></i>الكل</button>
+            <button class="swatch" data-color="gray"><i class="sw gray"></i>رصاصي</button>
+            <button class="swatch" data-color="white"><i class="sw white"></i>أبيض</button>
+            <button class="swatch" data-color="black"><i class="sw black"></i>أسود</button>
+          </div>
+        </div>
+      </section>
+
+      <p id="count" class="count" role="status"></p>
+      <section id="products" class="grid" aria-label="قائمة الحاسبات"></section>
+
+      <section class="points">
+        <h2>لماذا تشتري من عندنا؟</h2>
+        <div class="points-grid">
+          <article class="point"><h3>ثلاث شركات عالمية</h3><p>حاسبات Dell وHP وLenovo في مكان واحد.</p></article>
+          <article class="point"><h3>اختيار حسب اللون</h3><p>رصاصي أو أبيض أو أسود، لكل موديل.</p></article>
+          <article class="point"><h3>أسعار واضحة</h3><p>كل الأسعار معروضة بالدينار العراقي.</p></article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="about.html">من نحن</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+    <p>جميع الأسعار بالدينار العراقي (د.ع)</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
