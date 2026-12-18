@@ -193,4 +193,12 @@ th { background: var(--ink); color: #fff; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 
+.hero-logo{
+  display: block;
+  margin: 0 auto;
+max-width: 260px;
+width: 100%;
+height: auto;
+object-fit: contain;
 
+}
